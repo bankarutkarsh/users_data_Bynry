@@ -10,9 +10,7 @@ const routes = require('./Routes/routes');
 
 const app = express();
 
-const allowedOrigins = (process.env.ALLOWED_ORIGINS || 'http://localhost:3000')
-  .split(',')
-  .map((origin) => origin.trim());
+const allowedOrigins = (process.env.ALLOWED_ORIGINS);
 
 app.use(
   cors({
